@@ -14,7 +14,7 @@
 ### 👩‍💻 About Me
 
 - 🎓 Pursuing **B.Tech in Computer Science and Engineering** at **Manipal University Jaipur** *(2026 – 2030)*
-- 🧠 Solved **78+ algorithmic problems in C** on **CodeChef** *(Problem Solver & Code Enthusiast Bronze Badges)* and currently leveling up with **C++ & DSA**
+- 🧠 Solved **80+ algorithmic problems in C** on **CodeChef** *(Problem Solver & Code Enthusiast Bronze Badges)* and currently leveling up with **C++ & DSA**
 - 🎨 Certified in **Canva Graphic Design Essentials** — blending structured logic with clean UI/UX and custom pixel-art assets
 - 🌱 Upcoming goals: Mastering **C++ STL**, exploring **Python**, and building interactive full-stack projects
 - 🤝 Selected Participant for **Girls Who Code — Spring Pathway 2027** & proud member of **Rewriting the Code**
@@ -45,7 +45,7 @@
 
 ### 🏆 Highlights & Milestones
 
-- **CodeChef (`@thevidhipandey`):** 78+ Problems Solved • *Problem Solver (Bronze)* • *Code Enthusiast (Bronze)*
+- **CodeChef (`@thevidhipandey`):** 80+ Problems Solved • *Problem Solver (Bronze)* • *Code Enthusiast (Bronze)*
 - **Programs:** Girls Who Code Spring Pathway 2027 *(Selected)* • Rewriting the Code *(Member)*
 - **Certifications:** Canva Graphic Design Essentials
 
